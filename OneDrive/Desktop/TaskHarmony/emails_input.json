@@ -1,0 +1,252 @@
+[
+  {
+    "id": "EMAIL_001",
+    "subject": "RATE REQ // SEA // LCL // HONG KONG TO CHENNAI",
+    "body": "Dear Sir, Please quote LCL rate from Hong Kong to Chennai, 5 CBM, FOB terms."
+  },
+  {
+    "id": "EMAIL_002",
+    "subject": "CIF Rate - Shanghai to Mumbai",
+    "body": "Hi, We need CIF quotation for a shipment of 2000 kg from Shanghai to Mumbai."
+  },
+  {
+    "id": "EMAIL_003",
+    "subject": "Dangerous Goods - Class 3",
+    "body": "Please quote for Class 3 dangerous goods from Hong Kong to Nhava Sheva, 10 CBM, DDP terms."
+  },
+  {
+    "id": "EMAIL_004",
+    "subject": "Non-hazardous shipment",
+    "body": "Non-DG shipment from Singapore to Bangalore, 500 kg, FOB."
+  },
+  {
+    "id": "EMAIL_005",
+    "subject": "Multiple shipments - Quote needed",
+    "body": "Please quote for two shipments: 1) Hong Kong to Chennai, 500kg and 2) Shanghai to Mumbai, 300kg. FOB terms."
+  },
+  {
+    "id": "EMAIL_006",
+    "subject": "Weight in lbs conversion",
+    "body": "Please quote from Bangkok to Goa for 1000 lbs, CIF terms."
+  },
+  {
+    "id": "EMAIL_007",
+    "subject": "HK to Chennai - TBD weight",
+    "body": "Rate request from Hong Kong to Chennai. Weight: TBD. CBM: 3. FOB."
+  },
+  {
+    "id": "EMAIL_008",
+    "subject": "SEA LCL - Shanghai to Bangalore",
+    "body": "We need quotes for LCL from Shanghai to Bangalore, 2.5 CBM, EXW terms."
+  },
+  {
+    "id": "EMAIL_009",
+    "subject": "No incoterm mentioned",
+    "body": "Quote from Hong Kong to Mumbai for 1 CBM shipment."
+  },
+  {
+    "id": "EMAIL_010",
+    "subject": "Export from India",
+    "body": "Please provide rate for export LCL from Nhava Sheva to Hong Kong, 5 CBM, CFR terms."
+  },
+  {
+    "id": "EMAIL_011",
+    "subject": "Subject vs Body conflict",
+    "body": "We need CIF terms for shipment from Hong Kong to Mumbai"
+  },
+  {
+    "id": "EMAIL_012",
+    "subject": "Port not in reference",
+    "body": "Quote for SEA shipment from Dubai to Bangalore, 100 kg, DDP."
+  },
+  {
+    "id": "EMAIL_013",
+    "subject": "IMO dangerous goods",
+    "body": "IMDG Class 9 shipment from Hong Kong to Chennai, 2 CBM, FOB."
+  },
+  {
+    "id": "EMAIL_014",
+    "subject": "Both weight and CBM",
+    "body": "Shipment of 500 kg, 2.5 CBM from Shanghai to Mumbai, CIF terms."
+  },
+  {
+    "id": "EMAIL_015",
+    "subject": "Tonnes conversion",
+    "body": "Please quote for 5 MT shipment from Hong Kong to Goa, CFR."
+  },
+  {
+    "id": "EMAIL_016",
+    "subject": "Ambiguous incoterm",
+    "body": "Quote for 1 CBM from Hong Kong to Bangalore - FOB or CIF terms"
+  },
+  {
+    "id": "EMAIL_017",
+    "subject": "Zero weight specified",
+    "body": "Rate for 0 kg shipment from Hong Kong to Chennai, 0 CBM."
+  },
+  {
+    "id": "EMAIL_018",
+    "subject": "DG shipment with negation",
+    "body": "Non-hazardous chemical shipment from Shanghai to Mumbai, 100 kg, DAP."
+  },
+  {
+    "id": "EMAIL_019",
+    "subject": "All fields missing",
+    "body": "Hi, please quote."
+  },
+  {
+    "id": "EMAIL_020",
+    "subject": "Multiple ports mentioned",
+    "body": "Shipment Hong Kong -> Transship Singapore -> Mumbai, 10 CBM, FOB from Hong Kong."
+  },
+  {
+    "id": "EMAIL_021",
+    "subject": "ICD variations",
+    "body": "Rate from Shanghai to Bangalore ICD, 5 CBM, CIF."
+  },
+  {
+    "id": "EMAIL_022",
+    "subject": "Port abbreviation HK",
+    "body": "Rate from HK to Chennai, 2 CBM, FOB."
+  },
+  {
+    "id": "EMAIL_023",
+    "subject": "Nhava Sheva JNPT variation",
+    "body": "Quote for JNPT to Hong Kong, 8 CBM, CFR."
+  },
+  {
+    "id": "EMAIL_024",
+    "subject": "DPU incoterm",
+    "body": "Rate for 1.5 CBM from Hong Kong to Mumbai using DPU."
+  },
+  {
+    "id": "EMAIL_025",
+    "subject": "FCA incoterm",
+    "body": "Please quote FCA from Shanghai to Bangalore for 3 CBM."
+  },
+  {
+    "id": "EMAIL_026",
+    "subject": "CPT incoterm",
+    "body": "CPT rate for 2 CBM from Hong Kong to Chennai."
+  },
+  {
+    "id": "EMAIL_027",
+    "subject": "CIP incoterm",
+    "body": "CIP shipping cost for 500 kg from Shanghai to Mumbai."
+  },
+  {
+    "id": "EMAIL_028",
+    "subject": "Negative weight handling",
+    "body": "Rate for -5 CBM from Hong Kong to Chennai."
+  },
+  {
+    "id": "EMAIL_029",
+    "subject": "Dimensions not CBM",
+    "body": "Shipment 1m x 1m x 1m from Hong Kong to Mumbai, 100 kg, FOB."
+  },
+  {
+    "id": "EMAIL_030",
+    "subject": "Whitespace and case issues",
+    "body": "Rate req from  HONG KONG   to  CHENNAI , 2 CBM,  fob ."
+  },
+  {
+    "id": "EMAIL_031",
+    "subject": "Multiple India ports",
+    "body": "Quote for shipment to Mumbai or Chennai - both are options, from Hong Kong."
+  },
+  {
+    "id": "EMAIL_032",
+    "subject": "Incoterm at end",
+    "body": "Please provide rate for 3 CBM from Shanghai to Bangalore. Terms: DDP"
+  },
+  {
+    "id": "EMAIL_033",
+    "subject": "Class number without DG keyword",
+    "body": "Shipment of 2 CBM from Hong Kong to Chennai, Class 8 materials."
+  },
+  {
+    "id": "EMAIL_034",
+    "subject": "Hazardous mentioned",
+    "body": "Rate for hazardous chemical shipment, 1 CBM from Shanghai to Goa."
+  },
+  {
+    "id": "EMAIL_035",
+    "subject": "Non hazardous hyphenation",
+    "body": "Non-hazardous goods, 5 CBM from Hong Kong to Bangalore, FOB."
+  },
+  {
+    "id": "EMAIL_036",
+    "subject": "Subject FOB Body CIF",
+    "body": "CIF terms needed for 2 CBM Hong Kong to Mumbai shipment"
+  },
+  {
+    "id": "EMAIL_037",
+    "subject": "Decimal weight",
+    "body": "Rate for 123.456 kg from Shanghai to Chennai, CFR."
+  },
+  {
+    "id": "EMAIL_038",
+    "subject": "Decimal CBM",
+    "body": "Quote for 2.789 CBM from Hong Kong to Mumbai."
+  },
+  {
+    "id": "EMAIL_039",
+    "subject": "Both decimals",
+    "body": "Shipment: 567.123 kg, 3.456 CBM from Shanghai to Bangalore, CIF."
+  },
+  {
+    "id": "EMAIL_040",
+    "subject": "Not dangerous negation",
+    "body": "Not dangerous goods, 1 CBM from Hong Kong to Mumbai, FOB."
+  },
+  {
+    "id": "EMAIL_041",
+    "subject": "Export from Bangalore to HK",
+    "body": "LCL export rate from Bangalore to Hong Kong, 4 CBM, FOB."
+  },
+  {
+    "id": "EMAIL_042",
+    "subject": "Import to Mumbai",
+    "body": "LCL import rate to Mumbai from Shanghai, 6 CBM, CIF."
+  },
+  {
+    "id": "EMAIL_043",
+    "subject": "No port names recognized",
+    "body": "Quote from City A to City B for 1 CBM."
+  },
+  {
+    "id": "EMAIL_044",
+    "subject": "Lowercase incoterm",
+    "body": "Rate from Hong Kong to Chennai for 3 CBM with cif terms"
+  },
+  {
+    "id": "EMAIL_045",
+    "subject": "Mixed case",
+    "body": "ShAnGhAi to bAnGaLoRe, 2 CBM, FoB"
+  },
+  {
+    "id": "EMAIL_046",
+    "subject": "N/A weight",
+    "body": "Rate from Hong Kong to Mumbai, weight: N/A, 1 CBM, FOB."
+  },
+  {
+    "id": "EMAIL_047",
+    "subject": "To be confirmed",
+    "body": "Shipment from Shanghai to Bangalore, weight to be confirmed, 2 CBM, DDP."
+  },
+  {
+    "id": "EMAIL_048",
+    "subject": "Exceptional case",
+    "body": "Please quote DG shipment (not non-DG), 5 CBM from Hong Kong to Chennai."
+  },
+  {
+    "id": "EMAIL_049",
+    "subject": "Complex scenario",
+    "body": "Two shipments offered: HK to Chennai (3 CBM, DG) and Shanghai to Mumbai (2 CBM, non-DG). We'll take the first. CIF."
+  },
+  {
+    "id": "EMAIL_050",
+    "subject": "Complete info",
+    "body": "Please provide rate for 250 kg shipment, 1.5 CBM, from Hong Kong to Mumbai using CIF terms for non-hazardous goods."
+  }
+]

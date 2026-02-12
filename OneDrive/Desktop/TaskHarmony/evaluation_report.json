@@ -1,0 +1,2619 @@
+{
+  "email_results": [
+    {
+      "email_id": "EMAIL_001",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INMAA",
+          "actual": "INMAA",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Chennai",
+          "actual": "Chennai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 5.0,
+          "actual": 5.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_002",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "CNSHA",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Shanghai",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBOM",
+          "actual": "CNSHA",
+          "correct": false
+        },
+        "destination_port_name": {
+          "expected": "Mumbai",
+          "actual": "Shanghai",
+          "correct": false
+        },
+        "incoterm": {
+          "expected": "CIF",
+          "actual": "CIF",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": 2000.0,
+          "actual": 2000.0,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 5,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_003",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INNSA",
+          "actual": "INNSA",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Nhava Sheva",
+          "actual": "Nhava Sheva",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "DDP",
+          "actual": "DDP",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 10.0,
+          "actual": 10.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": true,
+          "actual": true,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_004",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "SGSIN",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Singapore",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBLR",
+          "actual": "INBLR",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Bangalore",
+          "actual": "Bangalore",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": 500.0,
+          "actual": 500.0,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_005",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INMAA",
+          "actual": "INMAA",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Chennai",
+          "actual": "Chennai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": 500.0,
+          "actual": 500.0,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_006",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "THBKK",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Bangkok Port",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INGOA",
+          "actual": "INGOA",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Goa",
+          "actual": "Goa",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "CIF",
+          "actual": "CIF",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": 453.59,
+          "actual": 453.592,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_007",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INMAA",
+          "actual": "INMAA",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Chennai",
+          "actual": "Chennai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 3.0,
+          "actual": 3.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_008",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "CNSHA",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Shanghai",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBLR",
+          "actual": "INBLR",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Bangalore",
+          "actual": "Bangalore",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "EXW",
+          "actual": "EXW",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 2.5,
+          "actual": 2.5,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_009",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBOM",
+          "actual": "INBOM",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Mumbai",
+          "actual": "Mumbai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 1.0,
+          "actual": 1.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_010",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_export_lcl",
+          "actual": "pl_sea_export_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "INNSA",
+          "actual": "INNSA",
+          "correct": true
+        },
+        "origin_port_name": {
+          "expected": "Nhava Sheva",
+          "actual": "Nhava Sheva",
+          "correct": true
+        },
+        "destination_port_code": {
+          "expected": "HKHKG",
+          "actual": "HKHKG",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Hong Kong",
+          "actual": "Hong Kong",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "CFR",
+          "actual": "CFR",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 5.0,
+          "actual": 5.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 9,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_011",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBOM",
+          "actual": "INBOM",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Mumbai",
+          "actual": "Mumbai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "CIF",
+          "actual": "CIF",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_012",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "origin_port_name": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "destination_port_code": {
+          "expected": "INBLR",
+          "actual": "INBLR",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Bangalore",
+          "actual": "Bangalore",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "DDP",
+          "actual": "DDP",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": 100.0,
+          "actual": 100.0,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 9,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_013",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INMAA",
+          "actual": "INMAA",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Chennai",
+          "actual": "Chennai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 2.0,
+          "actual": 2.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": true,
+          "actual": true,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_014",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "CNSHA",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Shanghai",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBOM",
+          "actual": "INCAL",
+          "correct": false
+        },
+        "destination_port_name": {
+          "expected": "Mumbai",
+          "actual": "Calcutta",
+          "correct": false
+        },
+        "incoterm": {
+          "expected": "CIF",
+          "actual": "CIF",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": 500.0,
+          "actual": 500.0,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 2.5,
+          "actual": 2.5,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 5,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_015",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INGOA",
+          "actual": "INGOA",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Goa",
+          "actual": "Goa",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "CFR",
+          "actual": "CFR",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": 5000.0,
+          "actual": 5000.0,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_016",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBLR",
+          "actual": "INBLR",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Bangalore",
+          "actual": "Bangalore",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 1.0,
+          "actual": 1.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_017",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INMAA",
+          "actual": "INMAA",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Chennai",
+          "actual": "Chennai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_018",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "CNSHA",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Shanghai",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBOM",
+          "actual": "INCAL",
+          "correct": false
+        },
+        "destination_port_name": {
+          "expected": "Mumbai",
+          "actual": "Calcutta",
+          "correct": false
+        },
+        "incoterm": {
+          "expected": "DAP",
+          "actual": "DAP",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": 100.0,
+          "actual": 100.0,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 5,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_019",
+      "field_results": {
+        "product_line": {
+          "expected": null,
+          "actual": "pl_sea_import_lcl",
+          "correct": false
+        },
+        "origin_port_code": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "origin_port_name": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "destination_port_code": {
+          "expected": null,
+          "actual": "INMAA",
+          "correct": false
+        },
+        "destination_port_name": {
+          "expected": null,
+          "actual": "Chennai",
+          "correct": false
+        },
+        "incoterm": {
+          "expected": null,
+          "actual": "FOB",
+          "correct": false
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 5,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_020",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBOM",
+          "actual": "INBOM",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Mumbai",
+          "actual": "Mumbai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 10.0,
+          "actual": 10.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_021",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "CNSHA",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Shanghai",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBLR",
+          "actual": "INBLR",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Bangalore",
+          "actual": "Bangalore",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "CIF",
+          "actual": "CIF",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 5.0,
+          "actual": 5.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_022",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INMAA",
+          "actual": "INMAA",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Chennai",
+          "actual": "Chennai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 2.0,
+          "actual": 2.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_023",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_export_lcl",
+          "actual": "pl_sea_export_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "INNSA",
+          "actual": "INNSA",
+          "correct": true
+        },
+        "origin_port_name": {
+          "expected": "Nhava Sheva",
+          "actual": "Nhava Sheva",
+          "correct": true
+        },
+        "destination_port_code": {
+          "expected": "HKHKG",
+          "actual": "HKHKG",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Hong Kong",
+          "actual": "Hong Kong",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "CFR",
+          "actual": "CFR",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 8.0,
+          "actual": 8.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 9,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_024",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBOM",
+          "actual": "INBOM",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Mumbai",
+          "actual": "Mumbai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "DPU",
+          "actual": "DPU",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 1.5,
+          "actual": 1.5,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_025",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "CNSHA",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Shanghai",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBLR",
+          "actual": "INBLR",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Bangalore",
+          "actual": "Bangalore",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FCA",
+          "actual": "FCA",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 3.0,
+          "actual": 3.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_026",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INMAA",
+          "actual": "INMAA",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Chennai",
+          "actual": "Chennai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "CPT",
+          "actual": "CPT",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 2.0,
+          "actual": 2.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_027",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "CNSHA",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Shanghai",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBOM",
+          "actual": "CNSHA",
+          "correct": false
+        },
+        "destination_port_name": {
+          "expected": "Mumbai",
+          "actual": "Shanghai",
+          "correct": false
+        },
+        "incoterm": {
+          "expected": "CIP",
+          "actual": "CIP",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": 500.0,
+          "actual": 500.0,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 5,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_028",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INMAA",
+          "actual": "INMAA",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Chennai",
+          "actual": "Chennai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": null,
+          "actual": 5.0,
+          "correct": false
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 6,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_029",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBOM",
+          "actual": "INBOM",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Mumbai",
+          "actual": "Mumbai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": 100.0,
+          "actual": 100.0,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_030",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INMAA",
+          "actual": "INMAA",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Chennai",
+          "actual": "Chennai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 2.0,
+          "actual": 2.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_031",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBOM",
+          "actual": "INBOM",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Mumbai",
+          "actual": "Mumbai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_032",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "CNSHA",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Shanghai",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBLR",
+          "actual": "INBLR",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Bangalore",
+          "actual": "Bangalore",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "DDP",
+          "actual": "DDP",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 3.0,
+          "actual": 3.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_033",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INMAA",
+          "actual": "INMAA",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Chennai",
+          "actual": "Chennai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 2.0,
+          "actual": 2.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": true,
+          "actual": false,
+          "correct": false
+        }
+      },
+      "correct_fields": 6,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_034",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "CNSHA",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Shanghai",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INGOA",
+          "actual": "INCAL",
+          "correct": false
+        },
+        "destination_port_name": {
+          "expected": "Goa",
+          "actual": "Calcutta",
+          "correct": false
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 1.0,
+          "actual": 1.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": true,
+          "actual": true,
+          "correct": true
+        }
+      },
+      "correct_fields": 5,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_035",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBLR",
+          "actual": "INBLR",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Bangalore",
+          "actual": "Bangalore",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 5.0,
+          "actual": 5.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_036",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBOM",
+          "actual": "INBOM",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Mumbai",
+          "actual": "Mumbai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "CIF",
+          "actual": "CIF",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 2.0,
+          "actual": 2.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_037",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "CNSHA",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Shanghai",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INMAA",
+          "actual": "INMAA",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Chennai",
+          "actual": "Chennai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "CFR",
+          "actual": "CFR",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": 123.46,
+          "actual": 123.46,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_038",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBOM",
+          "actual": "INBOM",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Mumbai",
+          "actual": "Mumbai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 2.79,
+          "actual": 2.79,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_039",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "CNSHA",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Shanghai",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBLR",
+          "actual": "INBLR",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Bangalore",
+          "actual": "Bangalore",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "CIF",
+          "actual": "CIF",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": 567.12,
+          "actual": 567.12,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 3.46,
+          "actual": 3.46,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_040",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBOM",
+          "actual": "INBOM",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Mumbai",
+          "actual": "Mumbai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 1.0,
+          "actual": 1.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_041",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_export_lcl",
+          "actual": "pl_sea_export_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "INBLR",
+          "actual": "INBLR",
+          "correct": true
+        },
+        "origin_port_name": {
+          "expected": "Bangalore",
+          "actual": "Bangalore",
+          "correct": true
+        },
+        "destination_port_code": {
+          "expected": "HKHKG",
+          "actual": "HKHKG",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Hong Kong",
+          "actual": "Hong Kong",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 4.0,
+          "actual": 4.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 9,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_042",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "CNSHA",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Shanghai",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBOM",
+          "actual": "CNSHA",
+          "correct": false
+        },
+        "destination_port_name": {
+          "expected": "Mumbai",
+          "actual": "Shanghai",
+          "correct": false
+        },
+        "incoterm": {
+          "expected": "CIF",
+          "actual": "CIF",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 6.0,
+          "actual": 6.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 5,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_043",
+      "field_results": {
+        "product_line": {
+          "expected": null,
+          "actual": "pl_sea_import_lcl",
+          "correct": false
+        },
+        "origin_port_code": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "origin_port_name": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "destination_port_code": {
+          "expected": null,
+          "actual": "INMAA",
+          "correct": false
+        },
+        "destination_port_name": {
+          "expected": null,
+          "actual": "Chennai",
+          "correct": false
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 1.0,
+          "actual": 1.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 6,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_044",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INMAA",
+          "actual": "INMAA",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Chennai",
+          "actual": "Chennai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "CIF",
+          "actual": "CIF",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 3.0,
+          "actual": 3.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_045",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_export_lcl",
+          "correct": false
+        },
+        "origin_port_code": {
+          "expected": "CNSHA",
+          "actual": "CNSHA",
+          "correct": true
+        },
+        "origin_port_name": {
+          "expected": "Shanghai",
+          "actual": "Shanghai",
+          "correct": true
+        },
+        "destination_port_code": {
+          "expected": "INBLR",
+          "actual": "INBLR",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Bangalore",
+          "actual": "Bangalore",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 2.0,
+          "actual": 2.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 8,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_046",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBOM",
+          "actual": "INBOM",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Mumbai",
+          "actual": "Mumbai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 1.0,
+          "actual": 1.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_047",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "CNSHA",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Shanghai",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBLR",
+          "actual": "INBLR",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Bangalore",
+          "actual": "Bangalore",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "DDP",
+          "actual": "DDP",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 2.0,
+          "actual": 2.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_048",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INMAA",
+          "actual": "INMAA",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Chennai",
+          "actual": "Chennai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "FOB",
+          "actual": "FOB",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 5.0,
+          "actual": 5.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": true,
+          "actual": true,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_049",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INMAA",
+          "actual": "INMAA",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Chennai",
+          "actual": "Chennai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "CIF",
+          "actual": "CIF",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 3.0,
+          "actual": 3.0,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": true,
+          "actual": true,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    },
+    {
+      "email_id": "EMAIL_050",
+      "field_results": {
+        "product_line": {
+          "expected": "pl_sea_import_lcl",
+          "actual": "pl_sea_import_lcl",
+          "correct": true
+        },
+        "origin_port_code": {
+          "expected": "HKHKG",
+          "actual": null,
+          "correct": false
+        },
+        "origin_port_name": {
+          "expected": "Hong Kong",
+          "actual": null,
+          "correct": false
+        },
+        "destination_port_code": {
+          "expected": "INBOM",
+          "actual": "INBOM",
+          "correct": true
+        },
+        "destination_port_name": {
+          "expected": "Mumbai",
+          "actual": "Mumbai",
+          "correct": true
+        },
+        "incoterm": {
+          "expected": "CIF",
+          "actual": "CIF",
+          "correct": true
+        },
+        "cargo_weight_kg": {
+          "expected": 250.0,
+          "actual": 250.0,
+          "correct": true
+        },
+        "cargo_cbm": {
+          "expected": 1.5,
+          "actual": 1.5,
+          "correct": true
+        },
+        "is_dangerous": {
+          "expected": false,
+          "actual": false,
+          "correct": true
+        }
+      },
+      "correct_fields": 7,
+      "total_fields": 9
+    }
+  ],
+  "total_emails": 50,
+  "total_correct_fields": 342,
+  "total_fields": 450,
+  "overall_accuracy_percent": 76.0,
+  "per_field_accuracy": {
+    "product_line": 94.0,
+    "origin_port_code": 14.000000000000002,
+    "origin_port_name": 14.000000000000002,
+    "destination_port_code": 84.0,
+    "destination_port_name": 84.0,
+    "incoterm": 98.0,
+    "cargo_weight_kg": 100.0,
+    "cargo_cbm": 98.0,
+    "is_dangerous": 98.0
+  }
+}
